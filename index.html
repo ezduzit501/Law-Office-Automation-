@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reclaimed Ventures | Law Office Automation</title>
+<meta name="description" content="Administrative workflow automation for small law offices. Faster lead response, fewer missed consultations, cleaner intake, and less staff time spent chasing paperwork.">
+<meta name="theme-color" content="#12161b">
+<meta name="author" content="Reclaimed Ventures LLC">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reclaimed Ventures">
+<meta property="og:title" content="Reclaimed Ventures | Law Office Automation">
+<meta property="og:description" content="Practical administrative automation for small law offices: faster lead response, fewer missed consultations, and cleaner intake workflows.">
+<meta property="og:image" content="https://ezduzit501.github.io/Law-Office-Automation-/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reclaimed Ventures. Law Office Automation. Workflows that protect time.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reclaimed Ventures | Law Office Automation">
+<meta name="twitter:description" content="Practical administrative automation for small law offices.">
+<meta name="twitter:image" content="https://ezduzit501.github.io/Law-Office-Automation-/assets/og-image.png">
+<link rel="canonical" href="https://ezduzit501.github.io/Law-Office-Automation-/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://videos.pexels.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link rel="preload" as="image" href="https://images.pexels.com/videos/8061655/pexels-photo-8061655.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Lora:ital,wght@1,400;1,500&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Reclaimed Ventures LLC",
+  "alternateName": "Reclaimed Ventures Law Office Automation",
+  "description": "Administrative workflow design and configuration for small law offices: missed-call text-back, intake routing, consultation reminders, document collection, and follow-up workflows.",
+  "url": "https://ezduzit501.github.io/Law-Office-Automation-/",
+  "telephone": "+1-501-295-1852",
+  "email": "jehensley501@gmail.com",
+  "founder": { "@type": "Person", "name": "James Hensley" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Conway", "addressRegion": "AR", "addressCountry": "US" },
+  "areaServed": "US",
+  "image": "https://ezduzit501.github.io/Law-Office-Automation-/assets/og-image.png"
+}
+</script>
+<style>
+/* Layout: ink "chambers" bands framing ivory "brief" pages; arch-topped media frames echo courthouse windows. */
+:root{
+  --ink:#12161b; --ink-2:#1a2027; --ink-3:#232a33;
+  --paper:#f6f3ec; --paper-2:#ede8dd; --card:#fbf9f4;
+  --gold:#ae8d55; --gold-lt:#c9ae7c; --gold-dk:#8a6c3c;
+  --text:#1b1f24; --mute:#55524a; --faint:#8b8678;
+  --hair:#d9d2c3; --ink-hair:#ffffff1f; --on-ink:#ece8df; --on-ink-mute:#b9b4a8;
+  --f-display:"Gloock", "Times New Roman", Georgia, serif;
+  --f-body:"Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --f-italic:"Lora", Georgia, "Times New Roman", serif;
+  --f-mono:"Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --gutter:max(20px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(20px, env(safe-area-inset-right, 0px));
+  --max:1180px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold-lt);outline-offset:3px;border-radius:2px}
+::selection{background:var(--gold-lt);color:var(--ink)}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--gold);color:var(--ink);padding:10px 16px;font-weight:600;text-decoration:none}
+.skip:focus{left:16px;top:16px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+
+/* type */
+.eyebrow{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.8}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(34px,4.4vw,54px)}
+h3{font-size:clamp(22px,2.2vw,26px);line-height:1.18}
+p{margin:0}
+.lede{font-size:17.5px;line-height:1.7;color:var(--mute);max-width:60ch}
+em.gold{font-family:var(--f-italic);font-style:italic;color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;font-family:var(--f-body);font-size:14px;font-weight:600;letter-spacing:.02em;text-decoration:none;border:1px solid var(--gold);background:var(--gold);color:#14110b;transition:background .25s,color .25s,border-color .25s,transform .25s;white-space:nowrap}
+.btn:hover{background:var(--gold-lt);border-color:var(--gold-lt);transform:translateY(-1px)}
+.btn svg{width:14px;height:14px;flex:none}
+.btn.ghost{background:transparent;color:var(--on-ink);border-color:#ffffff4d}
+.btn.ghost:hover{border-color:var(--gold-lt);color:var(--gold-lt);background:transparent}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.btn.dark:hover{background:var(--ink-3);border-color:var(--ink-3)}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#12161be6;backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid var(--ink-hair);color:var(--on-ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:74px}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;min-width:0}
+.seal{width:40px;height:40px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand-text strong{font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.brand-text small{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt);white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:13.5px}
+.nav-links a{text-decoration:none;color:var(--on-ink-mute);transition:color .2s}
+.nav-links a:hover{color:var(--on-ink)}
+.nav-right{display:flex;align-items:center;gap:18px}
+.nav-phone{font-family:var(--f-mono);font-size:13px;color:var(--gold-lt);text-decoration:none;white-space:nowrap}
+.nav .btn{min-height:42px;padding:0 18px;font-size:13px}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--on-ink);overflow:hidden;isolation:isolate}
+.media-bg{position:absolute;inset:0;z-index:-2;background:var(--ink) center/cover no-repeat}
+.media-bg video{width:100%;height:100%;object-fit:cover}
+.hero .media-bg{background-image:url("https://images.pexels.com/videos/8061655/pexels-photo-8061655.jpeg?auto=compress&cs=tinysrgb&w=1920");background-position:70% 40%}
+.hero .media-bg video{object-position:70% 40%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,#12161bf7 0%,#12161be6 38%,#12161b99 66%,#12161b73 100%),
+  linear-gradient(0deg,#12161b 0%,#12161b00 32%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(40px,6vw,88px);align-items:center;padding-block:clamp(72px,10vw,128px) clamp(64px,8vw,104px)}
+.hero h1{font-size:clamp(40px,6.4vw,84px);line-height:1;margin:26px 0 26px}
+.hero h1 .nw{white-space:nowrap}
+.hero h1 .gold{color:var(--gold-lt);display:block}
+.hero .lede{color:#cfcabe;font-size:18px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.micro{margin-top:22px;font-size:12.5px;color:#a19c90;max-width:56ch}
+
+/* demo */
+.demo{background:#161b21d9;border:1px solid #ffffff1f;padding:22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 30px 80px -30px #000c;position:relative}
+.demo::before{content:"";position:absolute;inset:8px;border:1px solid #c9ae7c26;pointer-events:none}
+.demo-top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #ffffff1a;padding-bottom:14px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#bdb8ac}
+.live{display:inline-flex;align-items:center;gap:8px;color:var(--gold-lt)}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--gold-lt);box-shadow:0 0 0 0 #c9ae7c80;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #c9ae7c80}70%{box-shadow:0 0 0 8px #c9ae7c00}100%{box-shadow:0 0 0 0 #c9ae7c00}}
+.phone{max-width:340px;margin:20px auto 6px;background:#f4f2ed;border-radius:22px;padding:14px 14px 16px;color:#20242a;box-shadow:inset 0 0 0 1px #00000014}
+.phone-head{display:flex;flex-direction:column;align-items:center;gap:2px;padding-bottom:10px;border-bottom:1px solid #00000014}
+.phone-head b{font-size:12px;font-weight:600}
+.phone-head span{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;color:#7a776f;text-transform:uppercase}
+.msg{font-size:12.5px;line-height:1.45;padding:10px 12px;border-radius:14px;margin-top:10px;max-width:86%;transition:opacity .45s,transform .45s}
+.msg small{display:block;font-family:var(--f-mono);font-size:9.5px;color:#6f6c65;margin-top:3px;letter-spacing:.04em}
+.in{background:#e3e1db;margin-right:auto;border-bottom-left-radius:4px}
+.out{background:#1d2229;color:#f1ede4;margin-left:auto;border-bottom-right-radius:4px}
+.sys{margin:12px auto 0;max-width:100%;text-align:center;background:transparent;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#7a776f;padding:0}
+.demo-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;padding-top:16px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;color:#d9d3c5;transition:opacity .45s,transform .45s}
+.demo-foot span{display:inline-flex;align-items:center;gap:6px}
+.demo-foot span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.is-hidden{opacity:0;transform:translateY(8px)}
+
+/* pillars */
+.pillars{background:var(--ink);color:var(--on-ink);border-top:1px solid var(--ink-hair)}
+.pillar-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pillar{padding:26px 22px 28px;border-left:1px solid var(--ink-hair);display:flex;flex-direction:column;gap:6px}
+.pillar:first-child{border-left:0;padding-left:0}
+.pillar b{font-family:var(--f-mono);font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-lt)}
+.pillar p{font-size:13.5px;color:var(--on-ink-mute);line-height:1.55}
+
+/* sections */
+section{padding-block:clamp(76px,10vw,128px)}
+.head{display:flex;flex-direction:column;gap:18px;max-width:720px;margin-bottom:clamp(40px,5vw,60px)}
+
+/* arch frame */
+.arch{position:relative;border-radius:999px 999px 0 0;overflow:hidden;background:var(--ink-2) center/cover no-repeat;aspect-ratio:3/4.2;max-width:100%;isolation:isolate}
+.arch video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.arch::after{content:"";position:absolute;inset:10px;border:1px solid #c9ae7c66;border-radius:999px 999px 0 0;pointer-events:none;z-index:2}
+.arch::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#12161b00 55%,#12161bb3 100%);z-index:1}
+.arch figcaption{position:absolute;left:24px;right:24px;bottom:22px;z-index:3;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#e8e2d4}
+
+/* thesis */
+.thesis-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(40px,7vw,104px);align-items:center}
+.thesis blockquote{margin:22px 0 0;font-family:var(--f-display);font-size:clamp(30px,3.6vw,46px);line-height:1.14;text-wrap:balance}
+.thesis blockquote em{font-family:var(--f-italic);font-style:italic;color:var(--gold-dk)}
+.thesis .lede{margin-top:26px}
+.gaps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--hair)}
+.gap{padding:22px 22px 22px 0;border-bottom:1px solid var(--hair)}
+.gap:nth-child(even){padding-left:22px;padding-right:0;border-left:1px solid var(--hair)}
+.gap b{display:block;font-size:15px;font-weight:600;margin-bottom:4px}
+.gap p{font-size:14px;color:var(--mute)}
+
+/* services */
+.services{background:var(--paper-2);border-block:1px solid var(--hair)}
+.svc-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(40px,6vw,88px);align-items:start}
+.svc-aside{position:sticky;top:110px;display:flex;flex-direction:column;gap:22px}
+.svc-aside .lede{font-size:16px}
+.svc-aside .arch{aspect-ratio:3/3.4;margin-top:8px}
+.ledger{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}
+.svc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:34px 0;border-bottom:1px solid var(--hair)}
+.numeral{font-family:var(--f-display);font-size:34px;line-height:1;color:var(--gold)}
+.svc .tag{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
+.svc h3{margin:8px 0 10px}
+.svc p{color:var(--mute);font-size:15px}
+.svc ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}
+.svc li{font-size:14px;color:var(--text);padding-left:18px;position:relative;line-height:1.5}
+.svc li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:1px;background:var(--gold)}
+.svc .outcome{margin-top:16px;font-family:var(--f-italic);font-style:italic;font-size:15.5px;color:var(--gold-dk)}
+
+/* cinematic band */
+.band{position:relative;isolation:isolate;overflow:hidden;color:var(--on-ink);padding-block:clamp(110px,15vw,190px)}
+.band .media-bg{background-image:url("https://images.pexels.com/videos/5636977/pexels-photo-5636977.jpeg?auto=compress&cs=tinysrgb&w=1920")}
+.band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#12161bcc,#12161bb3 50%,#12161be6)}
+.band-inner{max-width:880px}
+.band p.big{font-family:var(--f-display);font-size:clamp(34px,5vw,64px);line-height:1.06;text-wrap:balance;margin-top:22px}
+.band p.big span{color:var(--gold-lt)}
+.band p.sub{margin-top:24px;color:#cbc6ba;font-size:17px;max-width:58ch}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.step{padding:28px 26px 8px 0;position:relative}
+.step + .step{padding-left:26px;border-left:1px solid var(--hair)}
+.step .no{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;color:var(--gold-dk)}
+.step .kicker{display:block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-top:4px}
+.step h3{margin:14px 0 10px;font-size:24px}
+.step p{font-size:14.5px;color:var(--mute)}
+
+/* details */
+.details{background:var(--card);border-top:1px solid var(--hair)}
+.detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.detail h3{font-size:24px;margin:16px 0 18px}
+.detail ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.detail li{font-size:15px;color:var(--mute);padding-left:22px;position:relative;line-height:1.55}
+.detail li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border:1px solid var(--gold);transform:rotate(45deg)}
+.detail p{font-size:15px;color:var(--mute)}
+.detail .practice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}
+.detail .practice span{font-size:13.5px;padding:9px 12px;border:1px solid var(--hair);background:var(--paper);color:var(--text);text-align:center}
+
+/* cta */
+.cta{position:relative;isolation:isolate;overflow:hidden;color:var(--on-ink);padding-block:clamp(90px,12vw,150px)}
+.cta .media-bg{background-image:url("https://images.pexels.com/videos/39071580/courthouse-39071580.jpeg?auto=compress&cs=tinysrgb&w=1920")}
+.cta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,#12161bf5 0%,#12161be0 50%,#12161bb3 100%)}
+.cta-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(36px,6vw,80px);align-items:end}
+.cta h2{margin:22px 0 22px;font-size:clamp(36px,5vw,62px)}
+.cta .lede{color:#cbc6ba}
+.card{background:#12161bd9;border:1px solid #ffffff24;padding:30px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;flex-direction:column;gap:18px}
+.card .who{display:flex;flex-direction:column;gap:2px}
+.card .who b{font-family:var(--f-display);font-weight:400;font-size:26px;color:var(--paper)}
+.card .who span{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-lt)}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font-size:14.5px;border-top:1px solid #ffffff1f;padding-top:18px}
+.card dt{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#9d988c;padding-top:3px}
+.card dd{margin:0;overflow-wrap:anywhere}
+.card dd a{text-decoration:none;color:var(--on-ink);border-bottom:1px solid #c9ae7c66}
+.card dd a:hover{color:var(--gold-lt)}
+.card .btn{width:100%}
+
+/* footer */
+footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
+.foot-top{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid #ffffff14}
+.foot-top .brand-text strong{color:var(--on-ink)}
+.foot-links{display:flex;gap:28px;flex-wrap:wrap}
+.foot-links a{text-decoration:none;color:#c9c4b8}
+.foot-links a:hover{color:var(--gold-lt)}
+.disclaimer{margin-top:26px;font-size:12px;line-height:1.7;color:#8d897f;max-width:110ch}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;margin-top:24px;font-size:11.5px;color:#77736a}
+.foot-bottom a{color:#a7a296}
+
+/* reveal (content is visible at rest; JS adds the motion only) */
+.js .reveal{transform:translateY(22px);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in-view{transform:none}
+
+/* responsive */
+@media (max-width:1080px){
+  .nav-links{display:none}
+}
+@media (max-width:960px){
+  .hero-grid,.thesis-grid,.svc-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .svc-aside{position:static}
+  .svc-aside .arch{display:none}
+  .thesis-grid .arch{max-width:420px;aspect-ratio:3/3.6}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step:nth-child(3){padding-left:0;border-left:0}
+  .step:nth-child(n+3){border-top:1px solid var(--hair);margin-top:12px}
+  .detail-grid{grid-template-columns:minmax(0,1fr)}
+  .pillar-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pillar:nth-child(3){border-left:0;padding-left:0}
+  .pillar:nth-child(n+3){border-top:1px solid var(--ink-hair)}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .nav{min-height:66px}
+  .nav-phone{display:none}
+  .brand-text small{display:none}
+  .brand-text strong{font-size:11.5px;letter-spacing:.16em}
+  .seal{width:34px;height:34px}
+  .nav .btn{min-height:40px;padding:0 14px;font-size:12.5px}
+  .hero .lede{font-size:16.5px}
+  .actions .btn{flex:1 1 100%}
+  .demo{padding:16px}
+  .gaps{grid-template-columns:minmax(0,1fr)}
+  .gap,.gap:nth-child(even){padding:20px 0;border-left:0}
+  .svc{grid-template-columns:minmax(0,1fr);gap:10px;padding:28px 0}
+  .numeral{font-size:28px}
+  .svc ul{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .step,.step + .step{padding:24px 0 6px;border-left:0}
+  .step + .step{border-top:1px solid var(--hair);margin-top:0}
+  .pillar-row{grid-template-columns:minmax(0,1fr)}
+  .pillar,.pillar:nth-child(3){padding:18px 0;border-left:0}
+  .pillar + .pillar{border-top:1px solid var(--ink-hair)}
+  .card{padding:22px}
+  .eyebrow{font-size:10.5px;letter-spacing:.16em}
+  .eyebrow::before{width:20px}
+  .thesis-grid .arch{aspect-ratio:4/3.6;max-width:100%}
+  .foot-links{gap:12px 22px}
+  .hero h1 .nw{white-space:normal}
+  .demo-top{font-size:9.5px;letter-spacing:.08em}
+  .demo-top span{white-space:nowrap}
+}
+@media (max-width:420px){
+  .eyebrow::before{display:none}
+}
+@media (max-width:380px){
+  .brand-text strong{font-size:10.5px;letter-spacing:.12em}
+  .nav .btn{padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal,.is-hidden{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Reclaimed Ventures, back to top">
+      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="#ae8d55" stroke-width="1"/><circle cx="20" cy="20" r="15.6" fill="none" stroke="#ae8d55" stroke-width=".6"/><text x="20" y="24.6" text-anchor="middle" font-family="Gloock, Georgia, serif" font-size="13" fill="#ece8df" letter-spacing=".5">RV</text></svg>
+      <span class="brand-text"><strong>Reclaimed Ventures</strong><small>Law Office Automation</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#fit">Fit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-phone" href="tel:+15012951852">501-295-1852</a>
+      <a class="btn" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Book an Audit</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="media-bg" aria-hidden="true">
+      <video data-src="https://videos.pexels.com/video-files/8061655/8061655-uhd_2560_1440_25fps.mp4" muted loop playsinline preload="none" poster="https://images.pexels.com/videos/8061655/pexels-photo-8061655.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920"></video>
+    </div>
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Administrative systems for law offices</div>
+        <h1><span class="nw">Workflows that</span> <span class="gold">protect time.</span></h1>
+        <p class="lede">Reclaimed Ventures installs practical administrative automation for small law offices so calls get answered, consultations stay on schedule, intake stays organized, and staff spend less time chasing paperwork.</p>
+        <div class="actions">
+          <a class="btn" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Schedule a Free Workflow Audit
+            <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+          <a class="btn ghost" href="#services">Explore Services</a>
+        </div>
+        <p class="micro">Built around your firm's process. Configured with human review. No legal advice or guaranteed outcomes.</p>
+      </div>
+
+      <aside class="demo" aria-label="Illustrative missed-call text-back workflow">
+        <div class="demo-top"><span>Illustrative workflow</span><span class="live"><i></i>Example only</span></div>
+        <div class="phone">
+          <div class="phone-head"><b>[Firm Name]</b><span>Text message · Sample office</span></div>
+          <div class="msg sys" data-step>Missed call · 10:42 AM</div>
+          <div class="msg out" data-step>You've reached [Firm Name]. We're unavailable at the moment. Reply with your name and we'll follow up during office hours.<small>Firm-approved · Automatic</small></div>
+          <div class="msg in" data-step>This is Maria. I'd like to schedule a consultation.</div>
+          <div class="msg out" data-step>Thank you, Maria. Our office will review your request and contact you about scheduling.</div>
+        </div>
+        <div class="demo-foot" data-step><span>Inquiry captured</span><span>Office notified</span><span>Staff follow-up required</span></div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="pillars" aria-label="Outcomes">
+    <div class="wrap pillar-row">
+      <div class="pillar"><b>Faster lead response</b><p>Acknowledge missed inquiries and route them to the right person.</p></div>
+      <div class="pillar"><b>Fewer no-shows</b><p>Send approved consultation confirmations and reminders.</p></div>
+      <div class="pillar"><b>Cleaner intake</b><p>Collect the information the firm has decided it needs.</p></div>
+      <div class="pillar"><b>Less staff chasing</b><p>Track outstanding steps and prompt appropriate follow-up.</p></div>
+    </div>
+  </div>
+
+  <section class="thesis" aria-labelledby="thesis-title">
+    <div class="wrap thesis-grid">
+      <figure class="arch reveal" style="margin:0;background-image:url('https://images.pexels.com/videos/8061747/pexels-photo-8061747.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900')">
+        <video data-src="https://videos.pexels.com/video-files/8061747/8061747-uhd_1440_2560_25fps.mp4" muted loop playsinline preload="none" aria-hidden="true" poster="https://images.pexels.com/videos/8061747/pexels-photo-8061747.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"></video>
+        <figcaption>The operational gaps</figcaption>
+      </figure>
+      <div class="reveal">
+        <div class="eyebrow" id="thesis-title">Less chasing. More control.</div>
+        <blockquote>The highest-performing firms are not simply better lawyers. <em>They are better operators.</em></blockquote>
+        <p class="lede">Small administrative delays compound. A defined workflow helps the right person see what needs attention and what happens next.</p>
+        <div class="gaps">
+          <div class="gap"><b>The call you missed in court</b><p>Gets a clear, firm-approved next step instead of voicemail.</p></div>
+          <div class="gap"><b>The consultation on the calendar</b><p>Gets confirmed and reminded so the slot is not wasted.</p></div>
+          <div class="gap"><b>The new inquiry</b><p>Lands in a consistent, staff-reviewed intake process.</p></div>
+          <div class="gap"><b>The missing document</b><p>Gets tracked and requested without staff chasing it by hand.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap svc-grid">
+      <div class="svc-aside">
+        <div class="eyebrow">What we configure</div>
+        <h2 id="services-title">Five workflows. One more organized office.</h2>
+        <p class="lede">Each implementation is scoped with the firm. Message content, permissions, escalation rules, and human review are agreed before launch.</p>
+        <figure class="arch" style="margin:0;background-image:url('https://images.pexels.com/videos/5637947/pexels-photo-5637947.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900')">
+          <video data-src="https://videos.pexels.com/video-files/5637947/5637947-uhd_1440_2560_24fps.mp4" muted loop playsinline preload="none" aria-hidden="true" poster="https://images.pexels.com/videos/5637947/pexels-photo-5637947.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"></video>
+          <figcaption>The service collection</figcaption>
+        </figure>
+      </div>
+
+      <ol class="ledger">
+        <li class="svc reveal">
+          <span class="numeral" aria-hidden="true">I</span>
+          <div>
+            <span class="tag">Inquiry response</span>
+            <h3>Missed-call text-back</h3>
+            <p>Give callers a clear next step when the office cannot answer.</p>
+            <ul><li>Firm-approved acknowledgement</li><li>Capture caller name and callback request</li><li>Notify designated staff</li><li>Log follow-up status</li></ul>
+            <p class="outcome">Consultations recovered, not lost.</p>
+          </div>
+        </li>
+        <li class="svc reveal">
+          <span class="numeral" aria-hidden="true">II</span>
+          <div>
+            <span class="tag">Intake routing</span>
+            <h3>New-client intake routing</h3>
+            <p>Move new inquiries into a consistent, staff-reviewed process.</p>
+            <ul><li>Secure intake form configuration</li><li>Route by firm-defined matter category</li><li>Flag urgency for human review</li><li>Prepare an administrative summary</li></ul>
+            <p class="outcome">Cleaner handoffs, less administrative drag.</p>
+          </div>
+        </li>
+        <li class="svc reveal">
+          <span class="numeral" aria-hidden="true">III</span>
+          <div>
+            <span class="tag">Consultations</span>
+            <h3>Consultation reminders</h3>
+            <p>Reduce avoidable scheduling confusion with timely reminders.</p>
+            <ul><li>Confirmation messages</li><li>Firm-approved reminder schedule</li><li>Reschedule instructions</li><li>Internal status tracking</li></ul>
+            <p class="outcome">Better attendance, fewer empty calendar slots.</p>
+          </div>
+        </li>
+        <li class="svc reveal">
+          <span class="numeral" aria-hidden="true">IV</span>
+          <div>
+            <span class="tag">Document collection</span>
+            <h3>Document collection workflow</h3>
+            <p>Make requested items and outstanding tasks easier to track.</p>
+            <ul><li>Matter-specific checklists</li><li>Secure upload links</li><li>Missing-item reminders</li><li>Staff notifications</li></ul>
+            <p class="outcome">Files ready sooner, with less back-and-forth.</p>
+          </div>
+        </li>
+        <li class="svc reveal">
+          <span class="numeral" aria-hidden="true">V</span>
+          <div>
+            <span class="tag">Follow-up</span>
+            <h3>Follow-up and review requests</h3>
+            <p>Give staff a consistent way to manage approved next steps.</p>
+            <ul><li>Next-step follow-up tasks</li><li>Non-retained inquiry workflow</li><li>Closed-matter review request process</li><li>Basic activity reporting</li></ul>
+            <p class="outcome">Stronger conversion and a stronger reputation.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="band" role="region" aria-label="Approach">
+    <div class="media-bg" aria-hidden="true">
+      <video data-src="https://videos.pexels.com/video-files/5636977/5636977-uhd_2560_1440_24fps.mp4" muted loop playsinline preload="none" poster="https://images.pexels.com/videos/5636977/pexels-photo-5636977.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920"></video>
+    </div>
+    <div class="wrap">
+      <div class="band-inner reveal">
+        <div class="eyebrow">No mystery automation</div>
+        <p class="big">Your attorneys practice law. <span>The workflow handles the follow-up.</span></p>
+        <p class="sub">Nothing goes live until the firm has reviewed and approved every message, every trigger, and every handoff.</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Implementation</div>
+        <h2 id="process-title">Careful setup. Clear handoff.</h2>
+        <p class="lede">No mystery automation. The firm reviews the workflow before anything goes live.</p>
+      </div>
+      <ol class="steps" style="list-style:none;margin:0;padding:0">
+        <li class="step reveal"><span class="no">01</span><span class="kicker">Discovery</span><h3>Find the bottleneck.</h3><p>Map the current process, tools, staff roles, and points where work gets stuck.</p></li>
+        <li class="step reveal"><span class="no">02</span><span class="kicker">Configuration</span><h3>Design the workflow.</h3><p>Agree on triggers, message templates, permissions, and escalation rules.</p></li>
+        <li class="step reveal"><span class="no">03</span><span class="kicker">Review + Test</span><h3>Test before launch.</h3><p>Run sample scenarios and have the firm approve messages and handoffs.</p></li>
+        <li class="step reveal"><span class="no">04</span><span class="kicker">Handoff</span><h3>Train the people.</h3><p>Document the workflow and show staff how to review and manage it.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="details" id="fit" aria-label="Scope and fit">
+    <div class="wrap detail-grid">
+      <div class="detail reveal">
+        <div class="eyebrow">Every installation</div>
+        <h3>What is included.</h3>
+        <ul>
+          <li>Workflow scoping and design</li>
+          <li>Forms, messages, and routing setup</li>
+          <li>Tool connection and testing</li>
+          <li>Staff handoff and training</li>
+        </ul>
+      </div>
+      <div class="detail reveal">
+        <div class="eyebrow">Best fit</div>
+        <h3>High-touch practices.</h3>
+        <p>Practices where response time and clarity matter.</p>
+        <div class="practice"><span>Criminal defense</span><span>Family law</span><span>Immigration</span><span>Bankruptcy</span></div>
+      </div>
+      <div class="detail reveal">
+        <div class="eyebrow">Standards</div>
+        <h3>Confidentiality first.</h3>
+        <ul>
+          <li>The firm approves every message before launch</li>
+          <li>Human review at every escalation point</li>
+          <li>No legal advice, case evaluation, or guaranteed outcomes</li>
+          <li>Administrative workflows only</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact" aria-labelledby="cta-title">
+    <div class="media-bg" aria-hidden="true">
+      <video data-src="https://videos.pexels.com/video-files/39071580/16625520_1920_1080_60fps.mp4" muted loop playsinline preload="none" poster="https://images.pexels.com/videos/39071580/courthouse-39071580.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920"></video>
+    </div>
+    <div class="wrap cta-grid">
+      <div class="reveal">
+        <div class="eyebrow">Complimentary workflow audit</div>
+        <h2 id="cta-title">Find the bottleneck costing your firm time.</h2>
+        <p class="lede">We'll discuss how inquiries, consultations, intake, and follow-up currently move through your office. You'll leave with a clearer view of where a practical workflow may help. No purchase required.</p>
+      </div>
+      <div class="card reveal">
+        <div class="who"><b>James Hensley</b><span>Founder · Reclaimed Ventures LLC</span></div>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:+15012951852">501-295-1852</a></dd>
+          <dt>Email</dt><dd><a href="mailto:jehensley501@gmail.com?subject=Workflow%20audit%20request">jehensley501@gmail.com</a></dd>
+          <dt>Based</dt><dd>Conway, Arkansas</dd>
+        </dl>
+        <a class="btn" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Book a 30-Minute Call
+          <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="#top" aria-label="Reclaimed Ventures, back to top">
+        <svg class="seal" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="#ae8d55" stroke-width="1"/><circle cx="20" cy="20" r="15.6" fill="none" stroke="#ae8d55" stroke-width=".6"/><text x="20" y="24.6" text-anchor="middle" font-family="Gloock, Georgia, serif" font-size="13" fill="#ece8df" letter-spacing=".5">RV</text></svg>
+        <span class="brand-text"><strong>Reclaimed Ventures LLC</strong><small>Law Office Automation</small></span>
+      </a>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#fit">Fit</a>
+        <a href="#contact">Contact</a>
+        <a href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Book an Audit</a>
+      </nav>
+    </div>
+    <p class="disclaimer">Reclaimed Ventures LLC is not a law firm and does not provide legal advice, legal representation, case evaluation, or legal services. Services are limited to administrative workflow design and configuration. The law office remains responsible for all legal decisions, client communications, message approval, confidentiality safeguards, consent and opt-out practices, data retention, vendor review, and compliance with applicable professional-conduct and communications laws. Any sample names and messages shown here are fictional and illustrative. No client information is used in this demonstration. No outcome or performance result is guaranteed.</p>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> Reclaimed Ventures LLC · Conway, Arkansas</span>
+      <span>Footage by Pavel Danilyuk, Sora Shimazaki, and Fábio Reis de Abreu via <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var doc=document.documentElement;
+  doc.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var conn=navigator.connection||{};
+  var lite=reduce||conn.saveData||/(^|-)2g$/.test(conn.effectiveType||'');
+  var yr=document.getElementById('yr'); if(yr) yr.textContent=new Date().getFullYear();
+
+  /* Scroll reveal. Anything already on screen shows at once. */
+  var reveals=[].slice.call(document.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window)||reduce){reveals.forEach(function(el){el.classList.add('in-view')})}
+  else{
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in-view');ro.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    reveals.forEach(function(el){ro.observe(el)});
+  }
+
+  /* Videos: load only near the viewport, pause when off screen, skip on reduced motion or data saver. Posters stay as stills. */
+  var vids=[].slice.call(document.querySelectorAll('video[data-src]'));
+  if(!lite&&'IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(es){es.forEach(function(e){
+      var v=e.target;
+      if(e.isIntersecting){
+        if(!v.src){v.src=v.getAttribute('data-src');v.load()}
+        var p=v.play(); if(p&&p.catch) p.catch(function(){});
+      } else if(v.src){v.pause()}
+    })},{rootMargin:'200px 0px'});
+    vids.forEach(function(v){vo.observe(v)});
+  }
+
+  /* Demo conversation: complete at rest, then replays as a loop. */
+  if(!reduce){
+    var steps=[].slice.call(document.querySelectorAll('.demo [data-step]'));
+    var i=0;
+    function hideAll(){steps.forEach(function(s){s.classList.add('is-hidden')})}
+    function next(){
+      if(i<steps.length){steps[i].classList.remove('is-hidden');i++;setTimeout(next,i===1?700:1300)}
+      else{setTimeout(function(){hideAll();i=0;setTimeout(next,600)},3600)}
+    }
+    setTimeout(function(){hideAll();setTimeout(next,500)},3200);
+  }
+})();
+</script>
+</body>
+</html>
