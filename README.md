@@ -4,7 +4,7 @@ Official website for the law office automation service of **Reclaimed Ventures L
 
 Administrative workflow design and configuration for small law offices: missed-call text-back, new-client intake routing, consultation reminders, document collection, and follow-up workflows.
 
-**Live site:** https://ezduzit501.github.io/Law-Office-Automation-/
+**Live site:** https://law-office-automation.vercel.app
 
 ## Structure
 
@@ -14,7 +14,9 @@ Administrative workflow design and configuration for small law offices: missed-c
 | `404.html` | Branded "page not found" page |
 | `assets/` | Favicon, Apple touch icon, and social share image (`og-image.png`) |
 | `robots.txt` | Allows search engines to index the site |
-| `.nojekyll` | Tells GitHub Pages to serve files as-is |
+| `.nojekyll` | Tells GitHub Pages to serve files as-is (that copy redirects to Vercel) |
+| `sitemap.xml` | Page list for Google Search Console |
+| `vercel.json` | Vercel caching and security headers |
 
 ## Editing
 
@@ -28,7 +30,7 @@ Background footage is free-licensed stock from Pexels (Pavel Danilyuk, Sora Shim
 
 ## Hosting
 
-Served by GitHub Pages from the `main` branch root. A custom domain can be added later under **Settings → Pages → Custom domain**.
+Served by Vercel from the `main` branch; every push redeploys. The old GitHub Pages copy redirects to Vercel. `vercel.json` sets caching and security headers; `sitemap.xml` lists the page for Google.
 
 ## Disclaimer
 
