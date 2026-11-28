@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Intake Audit for Small Law Offices | Reclaimed Leads</title>
+<meta name="description" content="A $297 written review of how prospective clients reach your law office through your website. Evidence for every finding. Delivered by email in 3 business days. No call required.">
+<meta name="theme-color" content="#12161b">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://law-office-automation.vercel.app/intake-audit">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Intake Audit for Small Law Offices | Reclaimed Leads">
+<meta property="og:description" content="A written review of your public intake path. $297 one time. No call required.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Lora:ital,wght@1,400;1,500&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12161b; --ink-2:#1a2027; --ink-3:#232a33;
+  --paper:#f6f3ec; --paper-2:#ede8dd; --card:#fbf9f4;
+  --gold:#ae8d55; --gold-lt:#c9ae7c; --gold-dk:#7d6236;
+  --text:#1b1f24; --mute:#4f4c45; --faint:#6f6a5e;
+  --hair:#d9d2c3; --ink-hair:#ffffff1f; --on-ink:#ece8df; --on-ink-mute:#c2bdb1;
+  --ok:#2f6b4f; --gap:#9a3b2a;
+  --f-display:"Gloock","Times New Roman",Georgia,serif;
+  --f-body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --f-italic:"Lora",Georgia,"Times New Roman",serif;
+  --f-mono:"Geist Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --gutter:max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(16px, env(safe-area-inset-right, 0px));
+  --max:1120px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--gold);color:var(--ink);padding:10px 16px;font-weight:600;text-decoration:none}
+.skip:focus{left:16px;top:16px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+.eyebrow{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dk);font-weight:500;display:flex;align-items:center;gap:12px;margin:0}
+.on-ink .eyebrow,.hero .eyebrow{color:var(--gold-lt)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.8}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:clamp(20px,2vw,24px);line-height:1.2}
+p{margin:0}
+.lede{font-size:17px;line-height:1.7;color:var(--mute);max-width:62ch}
+em.gold{font-family:var(--f-italic);font-style:italic;color:var(--gold-dk)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;font-family:var(--f-body);font-size:15px;font-weight:600;letter-spacing:.02em;text-decoration:none;border:1px solid var(--gold);background:var(--gold);color:#14110b;transition:background .2s,border-color .2s}
+.btn:hover{background:var(--gold-lt);border-color:var(--gold-lt)}
+.btn.ghost{background:transparent;color:var(--on-ink);border-color:#ffffff59}
+.btn.ghost:hover{border-color:var(--gold-lt);color:var(--gold-lt)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.btn.dark:hover{background:var(--ink-3)}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:#12161bf2;border-bottom:1px solid var(--ink-hair);color:var(--on-ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.seal{width:38px;height:38px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand-text strong{font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+.brand-text small{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-lt);white-space:nowrap}
+.nav-links{display:flex;gap:24px;font-size:13.5px}
+.nav-links a{text-decoration:none;color:var(--on-ink-mute)}
+.nav-links a:hover{color:var(--on-ink)}
+.nav .btn{min-height:42px;padding:0 16px;font-size:13.5px}
+
+/* hero */
+.hero{background:var(--ink);color:var(--on-ink);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 10%,#ae8d5526,transparent 55%),radial-gradient(ellipse at 0% 100%,#23303d,transparent 60%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(56px,9vw,112px)}
+.hero h1{font-size:clamp(38px,6vw,72px);line-height:1.02;margin:22px 0 22px}
+.hero h1 span{color:var(--gold-lt);display:block}
+.hero .lede{color:#d4cfc3}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.micro{margin-top:18px;font-size:13px;color:#b5b0a4;max-width:56ch}
+.price-card{background:#161b21;border:1px solid #ffffff24;padding:28px;position:relative}
+.price-card::before{content:"";position:absolute;inset:8px;border:1px solid #c9ae7c33;pointer-events:none}
+.price-card .tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-lt)}
+.price{font-family:var(--f-display);font-size:64px;line-height:1;margin:12px 0 4px;color:var(--paper)}
+.price-note{font-size:14px;color:var(--on-ink-mute)}
+.price-card ul{list-style:none;margin:20px 0 22px;padding:18px 0 0;border-top:1px solid #ffffff1f;display:flex;flex-direction:column;gap:10px}
+.price-card li{font-size:14.5px;padding-left:20px;position:relative;color:#e4dfd4}
+.price-card li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border:1px solid var(--gold-lt);transform:rotate(45deg)}
+.price-card .btn{width:100%;position:relative}
+
+section{padding-block:clamp(60px,8vw,104px)}
+.head{display:flex;flex-direction:column;gap:16px;max-width:760px;margin-bottom:clamp(32px,4vw,52px)}
+.alt{background:var(--paper-2);border-block:1px solid var(--hair)}
+.on-ink{background:var(--ink);color:var(--on-ink)}
+.on-ink .lede{color:#cbc6ba}
+
+/* who */
+.fit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.fit > div{padding:24px 24px 6px 0}
+.fit > div + div{padding-left:24px;border-left:1px solid var(--hair)}
+.fit b{display:block;font-size:16px;margin-bottom:6px}
+.fit p{font-size:15px;color:var(--mute)}
+.notfit{margin-top:28px;font-size:15px;color:var(--mute);max-width:75ch}
+
+/* deliverables */
+.deliv{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair);counter-reset:d}
+.deliv > li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:26px 0;border-bottom:1px solid var(--hair)}
+.deliv > li::before{counter-increment:d;content:counter(d,upper-roman);font-family:var(--f-display);font-size:30px;line-height:1;color:var(--gold)}
+.deliv h3{margin:0 0 8px}
+.deliv p{color:var(--mute);font-size:15.5px}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;list-style:none;margin:14px 0 0;padding:0}
+.checks li{font-size:14.5px;padding-left:18px;position:relative;line-height:1.5}
+.checks li::before{content:"";position:absolute;left:0;top:.65em;width:8px;height:1px;background:var(--gold)}
+
+/* need + timeline */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px)}
+.box{background:var(--card);border:1px solid var(--hair);padding:26px}
+.box h3{margin-bottom:14px}
+.box ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:15.5px}
+.box .never{margin-top:16px;padding-top:14px;border-top:1px solid var(--hair);font-size:14.5px;color:var(--mute)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff33}
+.steps li{padding:24px 22px 6px 0}
+.steps li + li{padding-left:22px;border-left:1px solid #ffffff1f}
+.steps .no{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;color:var(--gold-lt)}
+.steps h3{margin:10px 0 8px;font-size:21px;color:var(--paper)}
+.steps p{font-size:14.5px;color:var(--on-ink-mute)}
+
+/* sample */
+.sample{background:var(--card);border:1px solid var(--hair);box-shadow:0 24px 60px -36px #0006}
+.sample-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;background:var(--ink);color:var(--on-ink);padding:12px 20px;font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.sample-bar .synth{color:#f0c98a}
+.sample-body{padding:clamp(20px,4vw,36px)}
+.sample-body h3{font-size:clamp(22px,2.4vw,28px)}
+.meta{font-family:var(--f-mono);font-size:12px;color:var(--faint);margin-top:8px;line-height:1.7;overflow-wrap:anywhere}
+.tally{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}
+.tally div{border:1px solid var(--hair);background:var(--paper);padding:12px}
+.tally b{display:block;font-family:var(--f-display);font-size:30px;font-weight:400;line-height:1}
+.tally span{font-size:12.5px;color:var(--mute)}
+.finding{border-top:1px solid var(--hair);padding:20px 0}
+.finding .sev{display:inline-block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;border:1px solid currentColor;margin-bottom:10px}
+.sev.gap{color:var(--gap)} .sev.fix{color:var(--gold-dk)} .sev.ok{color:var(--ok)}
+.finding h4{font-family:var(--f-body);font-size:17px;font-weight:600;margin:0 0 10px}
+.finding dl{margin:0;display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 16px;font-size:14.5px}
+.finding dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);padding-top:3px}
+.finding dd{margin:0}
+code{font-family:var(--f-mono);font-size:12.5px;background:var(--paper-2);border:1px solid var(--hair);padding:1px 5px;overflow-wrap:anywhere;word-break:break-word}
+.sample details{margin-top:8px}
+.sample summary{cursor:pointer;font-weight:600;padding:12px 0;color:var(--gold-dk)}
+.rec{background:var(--paper);border-left:3px solid var(--gold);padding:16px 18px;margin-top:20px;font-size:15px}
+
+/* scope + refund */
+.list-x{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.list-x li{padding-left:26px;position:relative;font-size:15.5px}
+.list-x li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:12px;background:linear-gradient(45deg,transparent 44%,var(--gap) 44%,var(--gap) 56%,transparent 56%),linear-gradient(-45deg,transparent 44%,var(--gap) 44%,var(--gap) 56%,transparent 56%)}
+.terms{display:flex;flex-direction:column;gap:14px}
+.terms div{border-left:2px solid var(--gold);padding:2px 0 2px 16px}
+.terms b{display:block;margin-bottom:2px}
+.terms p{font-size:15px;color:var(--mute)}
+
+/* faq */
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--hair);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font-weight:600;font-size:16.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:12px;font-family:var(--f-mono);font-size:22px;color:var(--gold-dk)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 0 18px;color:var(--mute);font-size:15.5px;max-width:70ch}
+
+/* cta + contact */
+.cta-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,64px);align-items:center}
+.contact{background:#161b21;border:1px solid #ffffff24;padding:26px}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font-size:15px}
+.contact dt{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#a7a296;padding-top:4px}
+.contact dd{margin:0;overflow-wrap:anywhere}
+.contact a{color:var(--on-ink);text-decoration-color:#c9ae7c88;text-underline-offset:3px}
+
+footer{background:#0c0f13;color:#aaa599;padding-block:44px 36px;font-size:13px}
+.disclaimer{font-size:12.5px;line-height:1.7;color:#99948a;max-width:110ch;margin-top:16px}
+.foot-bottom{display:flex;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;margin-top:22px;font-size:12px;color:#86827a}
+
+@media (max-width:960px){
+  .nav-links{display:none}
+  .hero-grid,.cta-grid,.two{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps li:nth-child(3){padding-left:0;border-left:0}
+  .steps li:nth-child(n+3){border-top:1px solid #ffffff1f}
+  .fit{grid-template-columns:minmax(0,1fr)}
+  .fit > div,.fit > div + div{padding:20px 0;border-left:0}
+  .fit > div + div{border-top:1px solid var(--hair)}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .brand-text small{display:none}
+  .brand-text strong{font-size:11.5px;letter-spacing:.14em}
+  .seal{width:32px;height:32px}
+  .nav .btn{padding:0 12px;font-size:13px}
+  .actions .btn{flex:1 1 100%}
+  .price{font-size:52px}
+  .checks{grid-template-columns:minmax(0,1fr)}
+  .deliv > li{grid-template-columns:minmax(0,1fr);gap:6px}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .steps li,.steps li + li{padding:20px 0 4px;border-left:0}
+  .steps li + li{border-top:1px solid #ffffff1f}
+  .tally{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .finding dl{grid-template-columns:minmax(0,1fr);gap:2px}
+  .finding dd{margin-bottom:8px}
+  .eyebrow{font-size:10.5px;letter-spacing:.14em}
+}
+@media (max-width:380px){ .nav .btn{display:none} }
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+@media print{ .site-header,.actions,.btn{display:none} .hero,.on-ink{background:#fff;color:#000} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Reclaimed Leads, back to top">
+      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="#ae8d55" stroke-width="1"/><circle cx="20" cy="20" r="15.6" fill="none" stroke="#ae8d55" stroke-width=".6"/><text x="20" y="24.6" text-anchor="middle" font-family="Gloock, Georgia, serif" font-size="13" fill="#ece8df" letter-spacing=".5">RL</text></svg>
+      <span class="brand-text"><strong>Reclaimed Leads</strong><small>A Reclaimed Ventures LLC service</small></span>
+    </a>
+    <nav class="nav-links" aria-label="On this page">
+      <a href="#what">What you get</a>
+      <a href="#sample">Sample</a>
+      <a href="#terms">Refunds</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="https://buy.stripe.com/8x214oeaH2RMcYB9fw8EM00">Buy the audit, $297</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Intake Audit for small law offices</p>
+        <h1>Find the inquiries <span>your website is losing.</span></h1>
+        <p class="lede">A written review of every way a prospective client can reach your office from your public website: the phone links, the email links, the contact form, booking, after-hours and texting. Every finding shows exactly what we saw on your page, why it matters, and how to fix it.</p>
+        <div class="actions">
+          <a class="btn" href="https://buy.stripe.com/8x214oeaH2RMcYB9fw8EM00">Buy the Intake Audit
+            <svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+          <a class="btn ghost" href="#sample">See a sample report</a>
+        </div>
+        <p class="micro">No call required. Bought, delivered and answered by email. Reclaimed Ventures LLC is not a law firm and this is not legal advice.</p>
+      </div>
+      <aside class="price-card" aria-label="Price and summary">
+        <span class="tag">One time, paid up front</span>
+        <p class="price">$297</p>
+        <p class="price-note">No subscription. Credited in full toward any setup package if you start within 30 days of delivery.</p>
+        <ul>
+          <li>Written report by email, with evidence for every finding</li>
+          <li>Delivered within 3 business days of your short form</li>
+          <li>We need your website address. Never client data.</li>
+          <li>Full refund any time before we start</li>
+        </ul>
+        <a class="btn" href="https://buy.stripe.com/8x214oeaH2RMcYB9fw8EM00">Buy now, $297</a>
+      </aside>
+    </div>
+  </div>
+
+  <section id="who" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Who it is for</p>
+        <h2 id="who-title">Small offices where every missed inquiry is a missed client.</h2>
+        <p class="lede">Built for solo and small law offices, roughly 1 to 15 attorneys, in practice areas where people call when something just happened: criminal defense, family law, immigration, bankruptcy and general practice.</p>
+      </div>
+      <div class="fit">
+        <div><b>You want an outside look</b><p>You suspect inquiries slip through, but nobody on staff has time to test the site on a phone the way a stranger would.</p></div>
+        <div><b>You'd rather read than talk</b><p>You want something you can forward to your web person or partner, not another sales call on your calendar.</p></div>
+        <div><b>You want a straight answer</b><p>If your site is in good shape, the report says so. If no package of ours fits, we say that too.</p></div>
+      </div>
+      <p class="notfit"><strong>Probably not for you</strong> if you need a full website redesign, search or ad strategy, a security assessment, or an opinion on bar advertising rules. We don't do those.</p>
+    </div>
+  </section>
+
+  <section class="alt" id="what" aria-labelledby="what-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Exactly what you get</p>
+        <h2 id="what-title">One report. Every finding backed by evidence.</h2>
+        <p class="lede">We save your public pages, run a set of fixed checks on them, then confirm every finding by hand in a normal browser on a desktop and a phone. Anything we can't confirm comes out of the report.</p>
+      </div>
+      <ol class="deliv">
+        <li>
+          <div>
+            <h3>A written Intake Audit report</h3>
+            <p>Sent by email as an attached document. It covers the homepage, your contact page, and up to 3 more public pages you name in the form.</p>
+            <ul class="checks" aria-label="What the report checks">
+              <li>Phone numbers: shown, tap-to-call, and dialing the number they show</li>
+              <li>Email links: going to the address they show, not template filler</li>
+              <li>Contact or intake form: its fields, whether it asks for a phone number, whether a CAPTCHA is in the way</li>
+              <li>Online consult booking: present or not</li>
+              <li>After-hours and response-time promises</li>
+              <li>A text message option</li>
+              <li>Spanish or other language options</li>
+              <li>Footer and menu links that go nowhere or back to the homepage</li>
+              <li>Privacy policy link</li>
+              <li>Copyright year, page title, and phone-screen setup</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Evidence, a reason and a fix for each finding</h3>
+            <p>Each finding names the page, quotes the exact text or link we saw, explains in plain language why it can cost you an inquiry, gives one concrete fix, and rates the effort. Screenshots are included where a picture makes a finding clearer.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>A ranked list and a do-it-yourself list</h3>
+            <p>The top items in order of what most likely costs you calls. A separate list of fixes your web person can make with no help from us.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>An honest recommendation, with a fixed price</h3>
+            <p>If the pages show a gap one of our packages fixes, we name the package and its fixed price, and why. If they don't, we say so and recommend nothing. You can buy any package by email. No call is required.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Questions answered and corrections made, by email</h3>
+            <p>For 14 days after delivery, reply with questions and we answer in writing. If anything in the report is wrong about your site, we correct it at no charge.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Optional: your Google Business Profile</h3>
+            <p>If you include its link in the form, we compare the phone number and website on that public listing with your site and note any mismatch.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="need" aria-labelledby="need-title">
+    <div class="wrap two">
+      <div>
+        <div class="head" style="margin-bottom:24px">
+          <p class="eyebrow">What we need from you</p>
+          <h2 id="need-title">A web address and a short form. That's it.</h2>
+          <p class="lede">The audit only looks at what any member of the public can see. We never need access to your systems.</p>
+        </div>
+        <div class="box">
+          <h3>You provide</h3>
+          <ul>
+            <li>Your website address and firm name, at checkout</li>
+            <li>A 5-question form, linked in your confirmation email. About 5 minutes.</li>
+            <li>Optional: up to 3 extra pages to include, and your Google Business Profile link</li>
+          </ul>
+          <p class="never"><strong>We never ask for</strong> client names, case details, passwords, logins, or access to your phone system, email, website admin or practice management software. Please don't send any.</p>
+        </div>
+      </div>
+      <div>
+        <div class="head" style="margin-bottom:24px">
+          <p class="eyebrow">The price</p>
+          <h2>$297, one time.</h2>
+          <p class="lede">Paid up front by card through Stripe. You get a Stripe receipt by email. No subscription and nothing renews.</p>
+        </div>
+        <div class="box">
+          <h3>The credit</h3>
+          <ul>
+            <li>The full $297 is credited toward the setup fee of Missed-Call Rescue, Consult Engine or Front Office System if you start within 30 days of delivery.</li>
+            <li>No obligation to buy anything else.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-ink" id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Delivery timeline</p>
+        <h2 id="timeline-title">From payment to report in about 3 business days.</h2>
+        <p class="lede">Everything happens by email. Business days are Monday to Friday, Central time, excluding US federal holidays.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="no">01 · Today</span><h3>You pay</h3><p>Stripe sends your receipt. Our confirmation email with the form link follows within 1 business day.</p></li>
+        <li><span class="no">02 · 5 minutes</span><h3>You send the form</h3><p>Five questions about how inquiries reach you. The clock starts when we have it.</p></li>
+        <li><span class="no">03 · Up to 3 days</span><h3>We review</h3><p>We save your public pages, run the checks, and confirm each finding in a browser on a desktop and a phone.</p></li>
+        <li><span class="no">04 · By email</span><h3>You get the report</h3><p>Within 3 business days of your form. Questions and corrections by email for 14 days.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="sample" aria-labelledby="sample-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Sample report</p>
+        <h2 id="sample-title">What a report looks like.</h2>
+        <p class="lede">This sample was produced by our audit tool from made-up web pages. <strong>Harborline Family Law, PLLC is a fictional firm.</strong> The town, address, phone numbers and web address are invented, and no real firm's site was used.</p>
+      </div>
+      <article class="sample" aria-label="Synthetic sample audit">
+        <div class="sample-bar"><span>Intake Audit · Excerpt</span><span class="synth">Synthetic sample · fictional firm</span></div>
+        <div class="sample-body">
+          <h3>Intake Audit: Harborline Family Law, PLLC</h3>
+          <p class="meta">Website: harborlinelaw.example (fictional)<br>Pages reviewed: homepage, contact page</p>
+          <div class="tally" role="list">
+            <div role="listitem"><b>5</b><span>Intake gaps</span></div>
+            <div role="listitem"><b>4</b><span>Website fixes</span></div>
+            <div role="listitem"><b>3</b><span>Worth knowing</span></div>
+            <div role="listitem"><b>3</b><span>Working well</span></div>
+          </div>
+
+          <div class="finding">
+            <span class="sev gap">Intake gap</span>
+            <h4>1. Email link is template filler</h4>
+            <dl>
+              <dt>What we saw</dt><dd>Homepage, line 28: the footer shows office@harborlinelaw.example, but the link <code>&lt;a href="mailto:info@mysite.com"&gt;</code> sends email to info@mysite.com, a template placeholder address.</dd>
+              <dt>Why it matters</dt><dd>A visitor who clicks to email the firm writes to an address that is not the firm's. Those messages never arrive.</dd>
+              <dt>Fix</dt><dd>Replace the placeholder with the firm's real address in both the link and the visible text.</dd>
+              <dt>Effort</dt><dd>Small website edit</dd>
+            </dl>
+          </div>
+
+          <div class="finding">
+            <span class="sev gap">Intake gap</span>
+            <h4>2. No response time or after-hours option stated</h4>
+            <dl>
+              <dt>What we saw</dt><dd>Neither page says what happens after hours or how fast the office replies. Homepage, line 24, lists hours: "Monday - Friday, 8:30 am to 5:00 pm".</dd>
+              <dt>Why it matters</dt><dd>A visitor who reaches voicemail after 5 PM does not know whether anyone will get back to them, or when. Many will call the next firm on the list.</dd>
+              <dt>Fix</dt><dd>State what happens after hours, for example "leave a message or text and we reply by 10 AM the next business day", and make sure it is true.</dd>
+              <dt>Effort</dt><dd>Website edit plus an office decision</dd>
+            </dl>
+          </div>
+
+          <div class="finding">
+            <span class="sev gap">Intake gap</span>
+            <h4>3. Contact form does not ask for a phone number</h4>
+            <dl>
+              <dt>What we saw</dt><dd>Contact page, line 15: the form fields are Full Name (required), Email Address (required), Subject, and Message (required). None asks for a phone number. A visible reCAPTCHA checkbox sits inside the form (line 24).</dd>
+              <dt>Why it matters</dt><dd>Without a phone number the office can only reply by email, and a call or text back is usually faster.</dd>
+              <dt>Fix</dt><dd>Add an optional phone field labeled so the visitor can say whether a text is okay.</dd>
+              <dt>Effort</dt><dd>Small website edit</dd>
+            </dl>
+          </div>
+
+          <details>
+            <summary>Show the rest of the excerpt</summary>
+            <div class="finding">
+              <span class="sev gap">Intake gap</span>
+              <h4>4. No online consultation booking found</h4>
+              <dl>
+                <dt>What we saw</dt><dd>No link, embed or script from a scheduling service on either page. Homepage, line 22: the "Schedule a Consultation" button links to /contact, the email form.</dd>
+                <dt>Fix</dt><dd>Add a booking page with the consult types and times the firm chooses, and link it from the header and contact page.</dd>
+                <dt>Effort</dt><dd>Setup project</dd>
+              </dl>
+            </div>
+            <div class="finding">
+              <span class="sev fix">Website fix</span>
+              <h4>6. Phone number shown as plain text, not tap-to-call</h4>
+              <dl>
+                <dt>What we saw</dt><dd>Homepage, line 12, and contact page, line 11: "Call today: 501-555-0123" is plain text with no <code>tel:</code> link.</dd>
+                <dt>Fix</dt><dd>Wrap the number in a tap-to-call link, for example <code>&lt;a href="tel:+15015550123"&gt;</code>.</dd>
+                <dt>Effort</dt><dd>Small website edit</dd>
+              </dl>
+            </div>
+            <div class="finding">
+              <span class="sev fix">Website fix</span>
+              <h4>7. Footer links labeled Privacy Policy and Disclaimer go to the homepage</h4>
+              <dl>
+                <dt>What we saw</dt><dd>Homepage, line 29: both links point to <code>/</code>.</dd>
+                <dt>Fix</dt><dd>Point each link to its real page, or remove it.</dd>
+              </dl>
+            </div>
+            <div class="finding">
+              <span class="sev ok">Working</span>
+              <h4>Mobile viewport tag is set, and page titles name the firm</h4>
+            </div>
+          </details>
+
+          <div class="rec">
+            <strong>Recommendation in this sample:</strong> fix the email link, phone link and footer links yourself; no package needed for those. For the gaps in booking, phone capture, after-hours response and texting, the sample recommends Consult Engine ($1,500 setup plus $249 a month), with the $297 audit credited toward setup. A real report recommends a package only when your pages show a gap it fixes.
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="alt" id="scope" aria-labelledby="scope-title">
+    <div class="wrap two">
+      <div>
+        <div class="head" style="margin-bottom:24px">
+          <p class="eyebrow">What the audit does not do</p>
+          <h2 id="scope-title">Clear limits.</h2>
+        </div>
+        <ul class="list-x">
+          <li>No legal advice. Reclaimed Ventures LLC is not a law firm and does not judge bar-rule, advertising, solicitation or privacy-law compliance.</li>
+          <li>No security testing of any kind. No scans, no probing, no attempts to get past logins or bot checks.</li>
+          <li>No access to private systems or client data. We only look at public pages.</li>
+          <li>No calls to your office, no mystery shopping, and no form submissions. We do not test whether your form delivers.</li>
+          <li>No guarantee of outcomes. The report does not promise more calls, consults, clients or revenue.</li>
+          <li>No website redesign. We point to fixes; making them is up to you or your web person, unless you later hire us for a package.</li>
+        </ul>
+      </div>
+      <div id="terms">
+        <div class="head" style="margin-bottom:24px">
+          <p class="eyebrow">Refunds and cancellation</p>
+          <h2>Simple terms.</h2>
+        </div>
+        <div class="terms">
+          <div><b>Before we start: full refund</b><p>Cancel any time before we begin your review by replying "cancel" to your confirmation email. Full refund, no questions. We begin only after your form arrives.</p></div>
+          <div><b>If we're late: your choice</b><p>If the report isn't delivered within 3 business days of receiving your form, you can choose a full refund or keep waiting.</p></div>
+          <div><b>If we can't find enough: full refund</b><p>If we can't confirm at least 3 specific, evidence-backed findings, we tell you and refund in full. You don't have to ask.</p></div>
+          <div><b>If your site blocks us: your choice</b><p>Some sites block automated page saving. We don't get around blocks. We'll ask you to save the pages from your browser and email them, or refund you in full.</p></div>
+          <div><b>After delivery</b><p>Because the work is done, there's no refund after delivery except as stated above. If anything in the report is factually wrong about your site, tell us within 14 days and we correct it at no charge.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Frequently asked.</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Do I have to get on a call?</summary><p>No. You buy online, answer a short form, and get the report by email. Questions are answered by email too. If you later want a package, that can be done by email as well.</p></details>
+        <details><summary>Is this legal advice?</summary><p>No. Reclaimed Ventures LLC is not a law firm. The audit is about the administrative path a prospective client takes to reach your office. It doesn't review whether your site complies with bar rules or any law. That's for your firm and its counsel.</p></details>
+        <details><summary>Will you call our office, submit our form or pose as a client?</summary><p>No. We only read public pages. We never place calls, send test inquiries or submit forms, so your staff and inbox won't be touched.</p></details>
+        <details><summary>Do you need a login or access to anything?</summary><p>No. Only your public website address. Please don't send passwords, client names or case details.</p></details>
+        <details><summary>How do you find problems?</summary><p>We save your public pages and run a fixed set of checks on them: phone and email links, forms, booking, after-hours and texting language, language options, footer links, privacy link, page title and phone-screen setup. Then a person confirms each finding in a normal browser on a desktop and a phone. Each finding quotes the exact text or link it is based on.</p></details>
+        <details><summary>What if our site is in good shape?</summary><p>The report will say so and list what's working. If we can't confirm at least 3 specific findings, you get a full refund automatically.</p></details>
+        <details><summary>What if our website blocks automated tools?</summary><p>We won't try to get around it. We'll email you and ask you to save the pages from your browser (File, then Save Page As) and send them to us, or we'll refund you in full. Your choice.</p></details>
+        <details><summary>Who sees the report?</summary><p>You do. We don't publish it or name your firm anywhere. We keep a copy of the report and the saved public pages so we can answer questions and make corrections.</p></details>
+        <details><summary>How does the $297 credit work?</summary><p>If you start Missed-Call Rescue, Consult Engine or Front Office System within 30 days of delivery, $297 comes off the setup fee. There's no obligation to buy anything.</p></details>
+        <details><summary>Can I get a receipt for my books?</summary><p>Yes. Stripe emails a receipt when you pay. Reply to the confirmation email if you need a different business name on it.</p></details>
+        <details><summary>Who is behind this?</summary><p>Reclaimed Leads is a service of Reclaimed Ventures LLC, an Arkansas LLC based in Conway, founded by James Hensley. We set up administrative workflows for small law offices: missed-call text-back, consult booking and reminders, intake routing and document collection.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-ink" id="contact" aria-labelledby="contact-title">
+    <div class="wrap cta-grid">
+      <div>
+        <p class="eyebrow">Get the audit</p>
+        <h2 id="contact-title" style="margin:18px 0">See your intake path the way a stranger does.</h2>
+        <p class="lede">$297, one time. Report by email within 3 business days of your form. No call required.</p>
+        <div class="actions"><a class="btn" href="https://buy.stripe.com/8x214oeaH2RMcYB9fw8EM00">Buy the Intake Audit, $297</a></div>
+      </div>
+      <div class="contact">
+        <dl>
+          <dt>Email</dt><dd><a href="mailto:james@onpaperapp.com?subject=Intake%20Audit%20question">james@onpaperapp.com</a></dd>
+          <dt>Mail</dt><dd>Reclaimed Ventures LLC<br>P.O. Box 11162<br>Conway, AR 72032</dd>
+          <dt>Replies</dt><dd>By email, within 1 business day</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:#ece8df">Reclaimed Leads</strong>, a service of Reclaimed Ventures LLC · P.O. Box 11162, Conway, AR 72032 · <a href="mailto:james@onpaperapp.com" style="color:#c9c4b8">james@onpaperapp.com</a></p>
+    <p class="disclaimer">Reclaimed Ventures LLC is not a law firm and does not provide legal advice, legal representation, case evaluation or legal services. The Intake Audit reviews the public, administrative path a prospective client takes to contact a law office. It does not evaluate compliance with rules of professional conduct, advertising or solicitation rules, privacy law or any other law, and it does not include security testing or access to private systems or client data. No outcome or result is guaranteed. The sample report on this page was generated from fictional web pages for a fictional firm.</p>
+    <div class="foot-bottom">
+      <span>© 2026 Reclaimed Ventures LLC · Conway, Arkansas</span>
+      <span>Payments processed by Stripe</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
