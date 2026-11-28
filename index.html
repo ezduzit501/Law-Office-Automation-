@@ -367,7 +367,7 @@ footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
     </nav>
     <div class="nav-right">
       <a class="nav-phone" href="tel:+15014285793">501-428-5793</a>
-      <a class="btn" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Book an Audit</a>
+      <a class="btn" href="/intake-audit">Intake Audit · $297</a>
     </div>
   </div>
 </header>
@@ -379,14 +379,14 @@ footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
     </div>
     <div class="wrap hero-grid">
       <div>
-        <h1><span class="eyebrow h1-kicker">Law office automation for small firms</span><span class="nw">Workflows that</span> <span class="gold">protect time.</span></h1>
-        <p class="lede">Reclaimed Ventures installs practical administrative automation for small law offices so calls get answered, consultations stay on schedule, intake stays organized, and staff spend less time chasing paperwork.</p>
+        <h1><span class="eyebrow h1-kicker">Law office automation for small firms</span><span class="nw">Turn more inquiries</span> <span class="gold">into consultations.</span></h1>
+        <p class="lede">Find the gaps in your public intake process, then fix the workflows behind missed calls, scheduling and follow-up. Start with a fixed-price written audit of your firm’s website. No sales call or system access required.</p>
         <div class="actions">
-          <a class="btn" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Schedule a Free Workflow Audit
+          <a class="btn" href="/intake-audit">Get the $297 Intake Audit</a>
+          <a class="btn ghost" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Discuss a workflow project
             <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-          <a class="btn ghost" href="/intake-audit">Get the $297 Intake Audit</a>
         </div>
-        <p class="micro">Built around your firm's process. Configured with human review. No legal advice or guaranteed outcomes.</p>
+        <p class="micro">One-time $297 · Written report within 3 business days of your completed form · Full audit credit toward eligible setup within 30 days.</p>
       </div>
 
       <aside class="demo" aria-label="Illustrative missed-call text-back workflow">
@@ -452,7 +452,7 @@ footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
             <h3>Missed-call text-back</h3>
             <p>Give callers a clear next step when the office cannot answer.</p>
             <ul><li>Firm-approved acknowledgement</li><li>Capture caller name and callback request</li><li>Notify designated staff</li><li>Log follow-up status</li></ul>
-            <p class="outcome">Consultations recovered, not lost.</p>
+            <p class="outcome">A clear next step for missed inquiries.</p>
           </div>
         </li>
         <li class="svc reveal">
@@ -472,7 +472,7 @@ footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
             <h3>Consultation reminders</h3>
             <p>Reduce avoidable scheduling confusion with timely reminders.</p>
             <ul><li>Confirmation messages</li><li>Firm-approved reminder schedule</li><li>Reschedule instructions</li><li>Internal status tracking</li></ul>
-            <p class="outcome">Better attendance, fewer empty calendar slots.</p>
+            <p class="outcome">Designed to reduce avoidable scheduling confusion.</p>
           </div>
         </li>
         <li class="svc reveal">
@@ -565,7 +565,7 @@ footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
     </div>
     <div class="wrap cta-grid">
       <div class="reveal">
-        <div class="eyebrow">Complimentary workflow audit</div>
+        <div class="eyebrow">Start with a written audit or talk to us</div>
         <h2 id="cta-title">Find the bottleneck costing your firm time.</h2>
         <p class="lede">We'll discuss how inquiries, consultations, intake, and follow-up currently move through your office. You'll leave with a clearer view of where a practical workflow may help. No purchase required.</p>
       </div>
@@ -576,9 +576,9 @@ footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
           <dt>Email</dt><dd><a href="mailto:james@onpaperapp.com?subject=Workflow%20audit%20request">james@onpaperapp.com</a></dd>
           <dt>Based</dt><dd>Conway, Arkansas</dd>
         </dl>
-        <a class="btn" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Book a 30-Minute Call
+        <a class="btn ghost" href="https://cal.com/james-hensley-6u98pw/30min" target="_blank" rel="noopener">Book a 30-Minute Call
           <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-        <a class="btn ghost" href="/intake-audit">Or buy the $297 Intake Audit, no call needed</a>
+        <a class="btn" href="/intake-audit">Get the $297 Intake Audit, no call needed</a>
       </div>
     </div>
   </section>
@@ -626,7 +626,7 @@ footer{background:#0c0f13;color:#a7a296;padding-block:56px 40px;font-size:13px}
 
   /* Videos: load only near the viewport, pause when off screen, skip on reduced motion or data saver. Posters stay as stills. */
   var vids=[].slice.call(document.querySelectorAll('video[data-src]'));
-  if(!lite&&'IntersectionObserver' in window){
+  if(!lite&&window.matchMedia('(min-width: 900px)').matches&&'IntersectionObserver' in window){
     var vo=new IntersectionObserver(function(es){es.forEach(function(e){
       var v=e.target;
       if(e.isIntersecting){
